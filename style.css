@@ -93,4 +93,28 @@ iframe {
   height: 100%;
   border: none;
 }
+/* === Overlay para editar streams === */
+
+.slot {
+  position: relative;
+}
+
+.slot .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  z-index: 2;
+}
+
+.slot:hover .overlay {
+  opacity: 1;
+}
 
